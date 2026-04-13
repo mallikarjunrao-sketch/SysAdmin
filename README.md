@@ -207,10 +207,11 @@ Dashboard:    Watch Watcher fire → Detective chain tools live →
 ```
 
 Or just press **D** inside the dashboard for an instant simulation.
-```
-## Team Members
 
-- **Mallikarjuna Rao R.V**  
-  [GitHub Profile](https://github.com/mallikarjunrao-sketch)
+ ## Team Members
+- [**Mallikarjun Rao R.V**](https://github.com/mallikarjunrao-sketch)
+
+
+
 
 
